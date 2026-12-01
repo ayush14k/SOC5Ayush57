@@ -11,9 +11,9 @@ public:
 
 void Accept()
 {
-	cout<<"Enter first number :";
+	cout<<"Enter first number: ";
 	cin>>a;
-	cout<<"Enter second number :";
+	cout<<"Enter second number: ";
 	cin>>b;
 }
 
@@ -37,8 +37,8 @@ return b;
 
 void display()
 {
-cout<<"Addition: "<<add()<<endl;
-cout<<"Larger Value:"<<largenum()<<endl;
+cout<<"Addition: "<< add() << endl;
+cout<<"Larger Value: "<< largenum() << endl;
 }
 };
 
